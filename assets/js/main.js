@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const location = document.getElementById('delivery-location').value.trim();
           
           let message = `*NOVO PEDIDO - JUMPSTART 4 EM 1*\n\n*Cliente:* ${name}\n*Telefone:* ${phone}\n*Local:* ${location}\n\n*Total:* 3.850 MT`;
-          const whatsappUrl = `https://wa.me/258833741968?text=${encodeURIComponent(message)}`;
+          const whatsappUrl = `https://wa.me/258878601481?text=${encodeURIComponent(message)}`;
 
           window.open(whatsappUrl, '_blank');
           document.getElementById('backup-whatsapp-link').href = whatsappUrl;
